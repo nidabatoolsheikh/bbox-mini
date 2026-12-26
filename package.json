@@ -1,0 +1,26 @@
+{
+  "name": "bbox-mini",
+  "version": "1.0.0",
+  "description": "Bounding boxes for any GeoJSON object.",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "gis",
+    "geo",
+    "geojson",
+    "maps",
+    "bbox",
+    "extent",
+    "bounds"
+  ],
+  "author": "nidabatoolsheikh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nidabatoolsheikh/bbox-mini.git"
+  },
+  "homepage": "https://github.com/nidabatoolsheikh/bbox-mini#readme",
+  "bugs": "https://github.com/nidabatoolsheikh/bbox-mini/issues"
+}
