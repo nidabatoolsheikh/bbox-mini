@@ -3,7 +3,7 @@
 Bounding boxes for any GeoJSON object. One file, no dependencies.
 
 ```sh
-npm install nidabatoolsheikh/bbox-mini
+npm install github:nidabatoolsheikh/bbox-mini
 ```
 
 ```js
